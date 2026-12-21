@@ -12,7 +12,10 @@ Página estática para o cliente (André) escolher entre 19 Bíblias (01–15 t�
 - Fotos recebidas ficam em `originais/` (fora do git).
 - Publicação: GitHub Pages, branch `main`, pasta raiz.
 
-## Pendências antes de publicar
+## Publicado
+https://biazutto.github.io/selecao-biblias/ (repo biazutto/selecao-biblias). Alterações: commit e push na `main`, só com confirmação.
+
+## Pendências
 - [x] `CONFIG.whatsapp` vazio (escolhe na hora)
 - [ ] Conferir nomes e cores (09–11 e 13–15 sem cor)
 - [x] 30 fotos em `imagens/`
